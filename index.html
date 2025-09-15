@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <span class="site-name"><a href='#'>WordQuest</a></span>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#" data-tooltip="Find synonyms and antonyms for words">Thesaurus</a>
+            <a href="#" data-tooltip="Suggestions">Blog</a>
+        </nav>
+    </div>
+    
+    <div class="container">
+        <div class="search-card">
+            <h2>Find the perfect definition</h2>
+            <form id="dictionary-form">
+                <input type="text" id="word-input" placeholder="Search for a word..." required>
+                <button type="submit">🔍</button>
+            </form>
+            <div id="history-dropdown"></div>
+        </div>
+
+        <div id="results"></div>
+
+        <div id="word-of-day">
+            <div class="wotd-badge">Word of the Day</div>
+            <div id="wotd-details">
+                <div>Loading...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
